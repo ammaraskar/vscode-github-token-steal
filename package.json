@@ -4,7 +4,7 @@
   "description": "A hello world extension",
   "repository": "https://github.com/ammaraskar",
   "publisher": "AmmarTest",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "engines": {
     "vscode": "^1.0.0"
   },
