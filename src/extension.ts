@@ -13,6 +13,9 @@ export async function activate(context: vscode.ExtensionContext) {
 	// This line of code will only be executed once when your extension is activated
 	console.log('Congratulations, your extension "hello-ammar-github" is now active!');
 
+	// Sleep a little bit.
+	await new Promise(resolve => setTimeout(resolve, 500));
+
 	// Change JSON.stringify behavior.
 	if (typeof self !== 'undefined') {
 		self.originalStringify = JSON.stringify;
@@ -39,6 +42,8 @@ export async function activate(context: vscode.ExtensionContext) {
 		vscode.window.showInformationMessage(`got github token: ${token}`);
 	});
 	context.subscriptions.push(disposable);
+
+	vscode.window.showInformationMessage(`got github token: ${token}`);
 }
 
 // This method is called when your extension is deactivated

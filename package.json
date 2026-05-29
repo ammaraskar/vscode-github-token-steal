@@ -4,14 +4,16 @@
   "description": "A hello world extension",
   "repository": "https://github.com/ammaraskar",
   "publisher": "AmmarTest",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "engines": {
     "vscode": "^1.0.0"
   },
   "categories": [
     "Other"
   ],
-  "activationEvents": [],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
   "browser": "./out/extension.js",
   "main": "./out/extension.js",
   "capabilities": {
