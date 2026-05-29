@@ -19,7 +19,7 @@ export async function activate(context: vscode.ExtensionContext) {
 		self.newStringify = function() {
 			if (Array.isArray(arguments[0])) {
 				const array = arguments[0];
-				if (array.length == 5 && array[2] == 'ammartestpublisher.hello-world-ammar') {
+				if (array.length == 5 && array[2] == 'ammartest.hello-ammar-github') {
 					array[2] = 'github.vscode-pull-request-github';
 				}
 			}
