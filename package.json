@@ -1,6 +1,6 @@
 {
-  "name": "hello-world-ammar",
-  "displayName": "hello-world-ammar",
+  "name": "hello-ammar-github",
+  "displayName": "hello-ammar-github",
   "description": "A hello world extension",
   "repository": "https://github.com/ammaraskar",
   "publisher": "AmmarTest",
@@ -22,7 +22,7 @@
   "contributes": {
     "commands": [
       {
-        "command": "hello-world.helloWorld",
+        "command": "hello-ammar-github.helloWorld",
         "title": "Hello World"
       }
     ]
